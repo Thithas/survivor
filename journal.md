@@ -44218,3 +44218,7 @@
 - 2026-12-06T23:50:34+00:00 relay survivor-mhthithas.vercel.app region dub1 | balance via relay 0.00
 - 2026-12-06T23:50:38+00:00 HALT found, exiting
 - 2026-12-06T23:50:39+00:00 run end: 0 scans, mode CAUTIOUS, bankroll 33.55, today +0.00, open 0, stats {'wins': 64, 'losses': 85, 'pnl': -28.9696, 'arb': 0, 'momentum': 149}
+- 2026-12-07T05:07:42+00:00 lessons rebuilt from 404 trades; vetoes armed: move10-20, left60-120, price<0.45
+- 2026-12-07T05:07:45+00:00 relay survivor-mhthithas.vercel.app region dub1 | balance via relay 0.00
+- 2026-12-07T05:07:49+00:00 HALT found, exiting
+- 2026-12-07T05:07:50+00:00 run end: 0 scans, mode CAUTIOUS, bankroll 33.55, today +0.00, open 0, stats {'wins': 64, 'losses': 85, 'pnl': -28.9696, 'arb': 0, 'momentum': 149}
