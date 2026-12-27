@@ -45569,3 +45569,4 @@
 {"slug": "btc-updown-5m-1798414800", "asset": "btc", "end": "2026-12-27T23:45:00+00:00", "open": null, "winner": 1, "snaps": [{"t": 10, "up": 0.001, "down": null, "mv": null}, {"t": 0, "up": 0.001, "down": null, "mv": null}]}
 {"slug": "xrp-updown-5m-1798414800", "asset": "xrp", "end": "2026-12-27T23:45:00+00:00", "open": null, "winner": 1, "snaps": [{"t": 10, "up": 0.001, "down": null, "mv": null}, {"t": 0, "up": 0.001, "down": null, "mv": null}]}
 {"slug": "eth-updown-5m-1798414800", "asset": "eth", "end": "2026-12-27T23:45:00+00:00", "open": null, "winner": 1, "snaps": [{"t": 10, "up": 0.001, "down": null, "mv": null}, {"t": 0, "up": 0.001, "down": null, "mv": null}]}
+{"slug": "sol-updown-5m-1798414800", "asset": "sol", "end": "2026-12-27T23:45:00+00:00", "open": null, "winner": 1, "snaps": [{"t": 10, "up": 0.01, "down": null, "mv": null}, {"t": 0, "up": 0.01, "down": null, "mv": null}]}
