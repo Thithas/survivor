@@ -46826,3 +46826,4 @@
 - 2026-12-27T23:56:44+00:00 heartbeat: 742 scans, 0 open, mode CAUTIOUS, bankroll 33.55, markets 100/5 in window across ['btc', 'doge', 'eth', 'sol', 'xrp'], best up+down 1.01 on btc-updown-5m-1798415700, opens 60, blocked by {'outside the last 150s': 5}, closest None
 - 2026-12-28T00:00:00+00:00 day rolled
 - 2026-12-28T00:00:03+00:00 heartbeat: 1023 scans, 0 open, mode CAUTIOUS, bankroll 33.55, markets 100/5 in window across ['btc', 'doge', 'eth', 'sol', 'xrp'], best up+down 1.01 on btc-updown-5m-1798416000, opens 60, blocked by {'outside the last 150s': 5}, closest None
+- 2026-12-28T00:00:14+00:00 heartbeat: 1024 scans, 0 open, mode CAUTIOUS, bankroll 33.55, markets 100/5 in window across ['btc', 'doge', 'eth', 'sol', 'xrp'], best up+down 1.01 on btc-updown-5m-1798416000, opens 60, blocked by {'outside the last 150s': 5}, closest None
