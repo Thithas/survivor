@@ -51159,3 +51159,6 @@
 - 2027-01-01T18:16:12+00:00 heartbeat: 18377 scans, 0 open, mode CAUTIOUS, bankroll 33.55, markets 100/5 in window across ['btc', 'doge', 'eth', 'sol', 'xrp'], best up+down 1.01 on btc-updown-5m-1798827300, opens 60, blocked by {'outside the last 150s': 5}, closest None
 - 2027-01-01T18:16:21+00:00 heartbeat: 18378 scans, 0 open, mode CAUTIOUS, bankroll 33.55, markets 100/5 in window across ['btc', 'doge', 'eth', 'sol', 'xrp'], best up+down 1.01 on btc-updown-5m-1798827300, opens 60, blocked by {'outside the last 150s': 5}, closest None
 - 2027-01-01T18:17:33+00:00 heartbeat: 18441 scans, 0 open, mode CAUTIOUS, bankroll 33.55, markets 100/5 in window across ['btc', 'doge', 'eth', 'sol', 'xrp'], best up+down 1.01 on btc-updown-5m-1798827300, opens 60, blocked by {'move under 25 bps': 5}, closest None
+- 2027-01-01T21:06:38+00:00 lessons rebuilt from 404 trades; vetoes armed: move10-20, left60-120, price<0.45
+- 2027-01-01T21:06:40+00:00 relay survivor-mhthithas.vercel.app region dub1 | balance via relay 0.00
+- 2027-01-01T21:06:46+00:00 heartbeat: 1 scans, 0 open, mode CAUTIOUS, bankroll 33.55, markets 100/5 in window across ['btc', 'doge', 'eth', 'sol', 'xrp'], best up+down 1.01 on btc-updown-5m-1798837500, opens 60, blocked by {'no opening price captured': 5}, closest None
