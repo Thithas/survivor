@@ -50884,3 +50884,4 @@
 - 2027-01-01T13:20:34+00:00 relay survivor-mhthithas.vercel.app region dub1 | balance via relay 0.00
 - 2027-01-01T13:20:41+00:00 heartbeat: 1 scans, 0 open, mode CAUTIOUS, bankroll 33.55, markets 100/5 in window across ['btc', 'doge', 'eth', 'sol', 'xrp'], best up+down 1.01 on btc-updown-5m-1798809600, opens 60, blocked by {'no opening price captured': 5}, closest None
 - 2027-01-01T13:26:47+00:00 heartbeat: 435 scans, 0 open, mode CAUTIOUS, bankroll 33.55, markets 100/5 in window across ['btc', 'doge', 'eth', 'sol', 'xrp'], best up+down 1.01 on btc-updown-5m-1798809900, opens 60, blocked by {'outside the last 150s': 5}, closest None
+- 2027-01-01T13:26:56+00:00 heartbeat: 436 scans, 0 open, mode CAUTIOUS, bankroll 33.55, markets 100/5 in window across ['btc', 'doge', 'eth', 'sol', 'xrp'], best up+down 1.01 on btc-updown-5m-1798809900, opens 60, blocked by {'outside the last 150s': 5}, closest None
